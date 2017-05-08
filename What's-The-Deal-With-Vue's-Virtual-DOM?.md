@@ -1,3 +1,7 @@
+*This was originally posted on the [Vue.js Developers Blog](http://vuejsdevelopers.com/2017/02/21/vue-js-virtual-dom/) on 2017-02-21.*
+
+***
+
 Many Javascript frameworks like Vue, React and Ember implement a "virtual DOM". 
 
 While it sounds like something from a sci-fi, its main purpose is to increase the speed and efficiency of DOM updates. It offers some additional benefits as well.
