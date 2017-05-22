@@ -2,6 +2,7 @@ Articles:
 
 - [What's The Deal With Vue's Virtual DOM?](https://github.com/vuejsdevelopers/blog/wiki/What's-The-Deal-With-Vue's-Virtual-DOM%3F)
 - [WTF is Vuex? A Beginner's Guide To Vue's Application Data Store](https://github.com/vuejsdevelopers/blog/wiki/WTF-is-Vuex%3F-A-Beginner's-Guide-To-Vue's-Application-Data-Store)
+- [Reactivity In Vue.js (And Its Pitfalls)](https://github.com/vuejsdevelopers/blog/wiki/Reactivity-In-Vue.js-(And-Its-Pitfalls))
 
 ***
 
