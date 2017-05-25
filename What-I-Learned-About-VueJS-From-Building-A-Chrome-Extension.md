@@ -1,6 +1,6 @@
 I wanted to experiment with building a Google Chrome extension with Vue.js so I decided to take the [Vue TodoMVC](https://vuejs.org/v2/examples/todomvc.html) and try to make it accessible from my browser toolbar:
 
-![](/images/posts/chrome_1.gif)
+![](http://vuejsdevelopers.com/images/posts/chrome_1.gif)
 
 Building a browser extension with Vue is a very similar process to building a regular web page with Vue, but there are a few key differences which I'll discuss in this article.
 
