@@ -10,7 +10,7 @@ And just to show off a bit, I'm even going to send data between this jQuery plug
 
 *jQuery UI Datepicker*
 
-> *Note: this article was originally posted [here on the Vue.js Developers blog](http://vuejsdevelopers.com/2017/05/20/vue-js-safely-jquery-plugin/?jsdojo_id=gbw_sjp) on 2017/05/28*
+> *Note: this article was originally posted [here on the Vue.js Developers blog](http://vuejsdevelopers.com/2017/05/20/vue-js-safely-jquery-plugin/?jsdojo_id=gbw_sjp) on 2017/05/20*
 
 ## The problem with using jQuery and Vue together
 
