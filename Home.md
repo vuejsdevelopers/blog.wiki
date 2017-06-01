@@ -4,6 +4,7 @@ Articles:
 - [WTF is Vuex? A Beginner's Guide To Vue's Application Data Store](https://github.com/vuejsdevelopers/blog/wiki/WTF-is-Vuex%3F-A-Beginner's-Guide-To-Vue's-Application-Data-Store)
 - [Reactivity In Vue.js (And Its Pitfalls)](https://github.com/vuejsdevelopers/blog/wiki/Reactivity-In-Vue.js-(And-Its-Pitfalls))
 - [What I Learned About VueJS From Building A Chrome Extension](https://github.com/vuejsdevelopers/blog/wiki/What-I-Learned-About-VueJS-From-Building-A-Chrome-Extension)
+- [How To (Safely) Use A jQuery Plugin With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/How-To-(Safely)-Use-A-jQuery-Plugin-With-Vue.js)
 
 ***
 
