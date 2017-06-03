@@ -1,3 +1,5 @@
+![](http://vuejsdevelopers.com/images/posts/wtf_vuex.jpg)
+
 Vuex. Is it pronounced “vewks”, or “veweks”? Or maybe it’s meant to be “vew”, pronounced with a French-style silent “x”?
 
 My trouble with understanding Vuex only began with the name.
@@ -14,7 +16,7 @@ After a bit of research and persistence the concepts behind the jargon finally s
 
 I’m still not quite sure how to pronounce it, but Vuex has become an essential piece in my Vue.js toolbelt. I think it’s totally worth your time to check it out too, so I’ve written this primer on Vuex to give you the background that I wish I’d had.
 
-*Note: This article was originally posted [here on the Vue.js Developers blog](http://vuejsdevelopers.com/2017/05/15/vue-js-what-is-vuex/?jsdojo_id=gbw_wfv) on 2017/05/15.*
+> *Note: This article was originally posted [here on the Vue.js Developers blog](http://vuejsdevelopers.com/2017/05/15/vue-js-what-is-vuex/?jsdojo_id=gbw_wfv) on 2017/05/15.*
 
 ## Understanding The Problem That Vuex Solves
 
@@ -118,4 +120,4 @@ Maybe you’re wondering now whether or not your app needs Vuex, how it integrat
 
 My goal in this article was just to give you a primer on Vuex. I hope you’ll find if you go to the documentation now, you’ll feel well equiped to get these answers yourself.
 
-*Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](http://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_wfv).*
+> *Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](http://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_wfv).*
