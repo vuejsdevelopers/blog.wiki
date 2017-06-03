@@ -1,4 +1,6 @@
-One things we love about Vue is the reactivity system. If we change a data value it triggers an update of the page to reflect that change.
+![](http://vuejsdevelopers.com/images/posts/reactivity.jpg)
+
+One thing we love about Vue is the reactivity system. If we change a data value it triggers an update of the page to reflect that change.
 
 For example:
 
@@ -25,7 +27,7 @@ setTimeout(function() {
 
 Data properties, like `message` in this example, are *reactive*, meaning they will trigger a re-render if changed. 
 
-*Note: this article was originally posted [here on the Vue.js Developers blog](http://vuejsdevelopers.com/2017/03/05/vue-js-reactivity?jsdojo_id=gbw_riv) on 2017/03/05*
+> *Note: this article was originally posted [here on the Vue.js Developers blog](http://vuejsdevelopers.com/2017/03/05/vue-js-reactivity?jsdojo_id=gbw_riv) on 2017/03/05*
 
 ## Pitfalls of automatic reactivity configuration
 
@@ -205,4 +207,4 @@ Again, `Vue.set` comes to the rescue:
 Vue.set(app.myArray, index, newVal);
 ```
 
-*Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](http://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_riv)*
+> *Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](http://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_riv)*
