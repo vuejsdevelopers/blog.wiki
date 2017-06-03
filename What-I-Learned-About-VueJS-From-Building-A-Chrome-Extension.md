@@ -1,3 +1,5 @@
+![](http://vuejsdevelopers.com/images/posts/chrome.jpg)
+
 I wanted to experiment with building a Google Chrome extension with Vue.js so I decided to take the [Vue TodoMVC](https://vuejs.org/v2/examples/todomvc.html) and try to make it accessible from my browser toolbar:
 
 ![](http://vuejsdevelopers.com/images/posts/chrome_1.gif)
