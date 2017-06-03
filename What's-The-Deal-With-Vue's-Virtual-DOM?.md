@@ -1,8 +1,11 @@
+
+![](http://vuejsdevelopers.com/images/posts/virtual_dom.jpg)
+
 Many Javascript frameworks like Vue, React and Ember implement a "virtual DOM". 
 
 While it sounds like something from a sci-fi, its main purpose is to increase the speed and efficiency of DOM updates. It offers some additional benefits as well.
 
-*Note: This was originally posted on the [Vue.js Developers Blog](http://vuejsdevelopers.com/2017/02/21/vue-js-virtual-dom/?jsdojo_id=gbw_vid) on 2017-02-21.*
+> *Note: This was originally posted on the [Vue.js Developers Blog](http://vuejsdevelopers.com/2017/02/21/vue-js-virtual-dom/?jsdojo_id=gbw_vid) on 2017-02-21.*
 
 ### Reminding ourselves what the DOM actually is
 
@@ -98,4 +101,4 @@ Why do this? There are several possible advantages:
 2. You can make your code universal. Since your Vue instance does not really on an HTML file it is also renderable by a server for server-side rendering.
 3. JSX. Render functions allow JS extensions like JSX which may be desirable for architecting a component-based app.
 
-*Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](http://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_vid).*
+> *Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](http://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_vid).*
