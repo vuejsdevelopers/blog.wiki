@@ -10,6 +10,7 @@ Articles:
 - [Don't Forget Browser Button UX In Your Vue.js App](https://github.com/vuejsdevelopers/blog/wiki/Don't-Forget-Browser-Button-UX-In-Your-Vue.js-App)
 - [Faking Server-Side Rendering With Vue.js and Laravel](https://github.com/vuejsdevelopers/blog/wiki/Faking-Server-Side-Rendering-With-Vue.js-and-Laravel)
 - [Pre-Render A Vue.js App (With Node Or Laravel)](https://github.com/vuejsdevelopers/blog/wiki/Pre-Render-A-Vue.js-App-(With-Node-Or-Laravel))
+- [7 Ways To Define A Component Template in Vue.js](https://github.com/vuejsdevelopers/blog/wiki/7-Ways-To-Define-A-Component-Template-in-Vue.js)
 
 ***
 
