@@ -1,3 +1,5 @@
+![](http://vuejsdevelopers.com/images/posts/jquery_plugin.jpg)
+
 It's not a great idea to use jQuery and Vue.js in the same UI. Don't do it if you can avoid it. 
 
 But you're probably reading this not because you *want* to use jQuery and Vue together, but because you *have to*. Perhaps a client is insisting on using a particular jQuery plugin that you won't have time to rewrite for Vue.
