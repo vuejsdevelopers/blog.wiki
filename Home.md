@@ -9,6 +9,7 @@ Articles:
 - [Use Any Javascript Library With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Use-Any-Javascript-Library-With-Vue.js)
 - [Don't Forget Browser Button UX In Your Vue.js App](https://github.com/vuejsdevelopers/blog/wiki/Don't-Forget-Browser-Button-UX-In-Your-Vue.js-App)
 - [Faking Server-Side Rendering With Vue.js and Laravel](https://github.com/vuejsdevelopers/blog/wiki/Faking-Server-Side-Rendering-With-Vue.js-and-Laravel)
+- [Pre-Render A Vue.js App (With Node Or Laravel)](https://github.com/vuejsdevelopers/blog/wiki/Pre-Render-A-Vue.js-App-(With-Node-Or-Laravel))
 
 ***
 
