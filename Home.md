@@ -6,6 +6,7 @@ Articles:
 - [What I Learned About VueJS From Building A Chrome Extension](https://github.com/vuejsdevelopers/blog/wiki/What-I-Learned-About-VueJS-From-Building-A-Chrome-Extension)
 - [How To (Safely) Use A jQuery Plugin With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/How-To-(Safely)-Use-A-jQuery-Plugin-With-Vue.js)
 - [When VueJS Can't Help You](https://github.com/vuejsdevelopers/blog/wiki/When-VueJS-Can't-Help-You)
+- [Use Any Javascript Library With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Use-Any-Javascript-Library-With-Vue.js)
 
 ***
 
