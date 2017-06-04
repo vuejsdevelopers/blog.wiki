@@ -40,7 +40,7 @@ The follow demonstrates a simple Vue app. It prints a message and has a button t
 new Vue({
   el: '#app',
   data: {
-    message: 'Hello Vue.js!
+    message: 'Hello Vue.js!'
   },
   methods: {
     reverseMessage: function () {
