@@ -16,6 +16,7 @@ Articles:
 - [Switching From React To Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Switching-From-React-To-Vue.js)
 - [React or Vue: Which Javascript UI Library Should You Be Using?](https://github.com/vuejsdevelopers/blog/wiki/React-or-Vue:-Which-Javascript-UI-Library-Should-You-Be-Using%3F)
 - [Drop jQuery From Your Bootstrap Project (And Replace it with Vue.js!)](https://github.com/vuejsdevelopers/blog/wiki/Drop-jQuery-From-Your-Bootstrap-Project-(And-Replace-it-with-Vue.js!))
+- [Vue.js is easier to learn than jQuery](https://github.com/vuejsdevelopers/blog/wiki/Vue.js-is-easier-to-learn-than-jQuery)
 
 ***
 
