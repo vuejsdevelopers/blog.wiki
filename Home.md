@@ -15,6 +15,7 @@ Articles:
 - [4 Things Vue.js Got Right](https://github.com/vuejsdevelopers/blog/wiki/4-Things-Vue.js-Got-Right)
 - [Switching From React To Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Switching-From-React-To-Vue.js)
 - [React or Vue: Which Javascript UI Library Should You Be Using?](https://github.com/vuejsdevelopers/blog/wiki/React-or-Vue:-Which-Javascript-UI-Library-Should-You-Be-Using%3F)
+- [Drop jQuery From Your Bootstrap Project (And Replace it with Vue.js!)](https://github.com/vuejsdevelopers/blog/wiki/Drop-jQuery-From-Your-Bootstrap-Project-(And-Replace-it-with-Vue.js!))
 
 ***
 
