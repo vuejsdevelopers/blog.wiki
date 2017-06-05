@@ -1,4 +1,4 @@
-![](/transitions.jpg)
+![](transitions.jpg)
 
 Transitions in Vue allow you to apply effects to elements when they are inserted, updated or removed from the DOM. For example, the classic fade:
 
