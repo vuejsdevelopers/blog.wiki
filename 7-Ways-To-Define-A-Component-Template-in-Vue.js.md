@@ -23,10 +23,9 @@ By default a template will be defined as a string in your JS file. I think we ca
 ```js
 Vue.component('my-checkbox', {
 	template: `<div class="checkbox-wrapper" @click="check">
-                   <div :class="{ checkbox: true, checked: checked }">
-</div>
-                   <div class="title">
-</div></div>`,
+                        <div :class="{ checkbox: true, checked: checked }"></div>
+                        <div class="title"></div>
+                   </div>`,
 	data() {
 		return { checked: false, title: 'Check me' }
 	},
@@ -47,9 +46,9 @@ This method isn't perfect, though; I find that most IDEs still give you grief wi
 ```js
 Vue.component('my-checkbox', {
 	template: `<div class="checkbox-wrapper" @click="check">
-							<div :class="{ checkbox: true, checked: checked }"></div>
-							<div class="title">{{ title }}</div>
-						</div>`,
+		         <div :class="{ checkbox: true, checked: checked }"></div>
+		         <div class="title">{{ title }}</div>
+		   </div>`,
 	data() {
 		return { checked: false, title: 'Check me' }
 	},
