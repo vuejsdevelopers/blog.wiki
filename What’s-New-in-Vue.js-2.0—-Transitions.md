@@ -6,7 +6,7 @@ Transitions in Vue allow you to apply effects to elements when they are inserted
 
 The transition system has been a feature of Vue since the first version, but in version 2 there have been some changes, mainly that it is now completely component-based (which I think is much better…more on this later).
 
-> *Note: this article was originally posted [here on the Vue.js Developers blog](https://medium.com/js-dojo/whats-new-in-vue-js-2-0-transitions-9db8f7a0dfe3?jsdojo_id=gbw_tra) on 2016/10/11*
+> *Note: this article was originally posted [here on Medium](https://medium.com/js-dojo/whats-new-in-vue-js-2-0-transitions-9db8f7a0dfe3?jsdojo_id=gbw_tra) on 2016/10/11*
 
 ### What transitions do
 
