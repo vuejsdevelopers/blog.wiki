@@ -129,33 +129,33 @@ Vue.component('my-checkbox', {
 		return createElement(
 			'div',
 		  	{
-					attrs: {
-						'class': 'checkbox-wrapper'
-					},
-					on: {
-						click: this.check
-					}
+			   attrs: {
+				'class': 'checkbox-wrapper'
+		           },  
+			   on: {
+				click: this.check
+			   }
 		  	},
 		  	[
-		    	createElement(
-	      		'div',
-	      		{
+		    	   createElement(
+	      		     'div',
+	      		     {
 	        		'class': {
 	        			checkbox: true,
 	        			checked: this.checked
         			}
-	      		}
+	      		    }
 		    	),
 		    	createElement(
-	      		'div',
-	      		{
+	      		    'div',
+	      		    {
 	        		attrs: {
 	          		'class': 'title'
 	        		}
-	      		},
-	      		[ this.title ]
+	      		    },
+	      		    [ this.title ]
 		    	)
-		  	]
+		  ]
 		);
 	}
 });
