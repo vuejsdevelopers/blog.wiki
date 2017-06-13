@@ -7,6 +7,7 @@
 - [Pre-Render A Vue.js App (With Node Or Laravel)](https://github.com/vuejsdevelopers/blog/wiki/Pre-Render-A-Vue.js-App-(With-Node-Or-Laravel))
 - [React or Vue: Which Javascript UI Library Should You Be Using?](https://github.com/vuejsdevelopers/blog/wiki/React-or-Vue:-Which-Javascript-UI-Library-Should-You-Be-Using%3F)
 - [Reactivity In Vue.js (And Its Pitfalls)](https://github.com/vuejsdevelopers/blog/wiki/Reactivity-In-Vue.js-(And-Its-Pitfalls))
+- [Single Page App Backends: Where Laravel Beats Node.js](https://github.com/vuejsdevelopers/blog/wiki/Single-Page-App-Backends:-Where-Laravel-Beats-Node.js)
 - [Switching From React To Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Switching-From-React-To-Vue.js)
 - [Use Any Javascript Library With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Use-Any-Javascript-Library-With-Vue.js)
 - [Using JSX with Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Using-JSX-with-Vue.js)
