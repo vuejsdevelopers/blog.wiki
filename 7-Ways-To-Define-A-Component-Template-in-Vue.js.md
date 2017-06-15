@@ -135,27 +135,27 @@ Vue.component('my-checkbox', {
         }
       },
       [
-          createElement(
-	    'div',
-	     {
-	      'class': {
-	        checkbox: true,
-	        checked: this.checked
-        	}
-	      }
-             ),
-	  createElement(
-	    'div',
-	     {
-	      attrs: {
-	        'class': 'title'
-	        }
-	      },
-	      [ this.title ]
+        createElement(
+	  'div',
+	  {
+	    'class': {
+	      checkbox: true,
+	      checked: this.checked
+            }
+	  }
+        ),
+	createElement(
+	  'div',
+	  {
+	    attrs: {
+	      'class': 'title'
+	    }
+	  },
+	  [ this.title ]
 	)
-       ]
-      );
-     }
+      ]
+    );
+  }
 });
 ```
 
@@ -175,9 +175,9 @@ Vue.component('my-checkbox', {
   },
   render() {
     return <div class="checkbox-wrapper" onClick={ this.check }>
-      <div class={{ checkbox: true, checked: this.checked }}></div>
-        <div class="title">{ this.title }</div>
-      </div>
+             <div class={{ checkbox: true, checked: this.checked }}></div>
+             <div class="title">{ this.title }</div>
+           </div>
   }
 });
 ```
