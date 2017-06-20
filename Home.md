@@ -2,6 +2,7 @@
 - [7 Ways To Define A Component Template in Vue.js](https://github.com/vuejsdevelopers/blog/wiki/7-Ways-To-Define-A-Component-Template-in-Vue.js)
 - [Don't Forget Browser Button UX In Your Vue.js App](https://github.com/vuejsdevelopers/blog/wiki/Don't-Forget-Browser-Button-UX-In-Your-Vue.js-App)
 - [Drop jQuery From Your Bootstrap Project (And Replace it with Vue.js!)](https://github.com/vuejsdevelopers/blog/wiki/Drop-jQuery-From-Your-Bootstrap-Project-(And-Replace-it-with-Vue.js!))
+- [Extending VueJS Components](https://github.com/vuejsdevelopers/blog/wiki/Extending-VueJS-Components)
 - [Faking Server-Side Rendering With Vue.js and Laravel](https://github.com/vuejsdevelopers/blog/wiki/Faking-Server-Side-Rendering-With-Vue.js-and-Laravel)
 - [How To (Safely) Use A jQuery Plugin With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/How-To-(Safely)-Use-A-jQuery-Plugin-With-Vue.js)
 - [Pre-Render A Vue.js App (With Node Or Laravel)](https://github.com/vuejsdevelopers/blog/wiki/Pre-Render-A-Vue.js-App-(With-Node-Or-Laravel))
