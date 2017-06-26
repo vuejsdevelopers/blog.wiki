@@ -1,4 +1,5 @@
 - [4 Things Vue.js Got Right](https://github.com/vuejsdevelopers/blog/wiki/4-Things-Vue.js-Got-Right)
+- [4 Ways To Boost Your Vue.js App With Webpack](https://github.com/vuejsdevelopers/blog/wiki/4-Ways-To-Boost-Your-Vue.js-App-With-Webpack)
 - [7 Ways To Define A Component Template in Vue.js](https://github.com/vuejsdevelopers/blog/wiki/7-Ways-To-Define-A-Component-Template-in-Vue.js)
 - [Don't Forget Browser Button UX In Your Vue.js App](https://github.com/vuejsdevelopers/blog/wiki/Don't-Forget-Browser-Button-UX-In-Your-Vue.js-App)
 - [Drop jQuery From Your Bootstrap Project (And Replace it with Vue.js!)](https://github.com/vuejsdevelopers/blog/wiki/Drop-jQuery-From-Your-Bootstrap-Project-(And-Replace-it-with-Vue.js!))
