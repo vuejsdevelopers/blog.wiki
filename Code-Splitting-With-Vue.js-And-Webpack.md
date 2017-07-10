@@ -177,6 +177,6 @@ The most obvious way is by *page*. For example, say you have two pages in your a
 
 But there are other ways, for example, you could split on any components that are conditionally shown (tabs, modals, dropdown menus etc) or that are below the page fold.
 
-For my next article I'll explore some different code splitting architectures for a Vue.js SPA so [stay tuned](/newsletter)!
+For my next article I'll explore some different code splitting architectures for a Vue.js SPA so [stay tuned](http://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_csv)!
 
 > *Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](http://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_csv)*
