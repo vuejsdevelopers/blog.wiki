@@ -2,6 +2,7 @@
 - [4 Ways To Boost Your Vue.js App With Webpack](https://github.com/vuejsdevelopers/blog/wiki/4-Ways-To-Boost-Your-Vue.js-App-With-Webpack)
 - [5 Great Talks From VueConf 2017, The First Vue.js Conference](https://github.com/vuejsdevelopers/blog/wiki/5-Great-Talks-From-VueConf-2017,-The-First-Vue.js-Conference)
 - [7 Ways To Define A Component Template in Vue.js](https://github.com/vuejsdevelopers/blog/wiki/7-Ways-To-Define-A-Component-Template-in-Vue.js)
+- [Code Splitting With Vue.js And Webpack](https://github.com/vuejsdevelopers/blog/wiki/Code-Splitting-With-Vue.js-And-Webpack)
 - [Don't Forget Browser Button UX In Your Vue.js App](https://github.com/vuejsdevelopers/blog/wiki/Don't-Forget-Browser-Button-UX-In-Your-Vue.js-App)
 - [Drop jQuery From Your Bootstrap Project (And Replace it with Vue.js!)](https://github.com/vuejsdevelopers/blog/wiki/Drop-jQuery-From-Your-Bootstrap-Project-(And-Replace-it-with-Vue.js!))
 - [Extending VueJS Components](https://github.com/vuejsdevelopers/blog/wiki/Extending-VueJS-Components)
