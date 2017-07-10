@@ -5,7 +5,6 @@ VueConf 2017, the first official Vue.js conference, took place over the last two
 The event was held in Wrocław (pronouned "vratslaw", from what I can gather), which is a beautiful and historic city in the South-West of Poland. Around 300 people attended including many Polish locals, Europeans from surrounding countries like Germany and Hungary, and a number of adventerous developers from far away countries like the US, India and Australia (me).
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Over 300 people are today at <a href="https://twitter.com/hashtag/vueconf2017?src=hash">#vueconf2017</a>! <a href="https://t.co/aLTFTgDmWL">pic.twitter.com/aLTFTgDmWL</a></p>&mdash; VueConf (@VueConf) <a href="https://twitter.com/VueConf/status/877857902320549888">June 22, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 The conference featured a keynote from Vue.js founder Evan You, and variety of interesting talks from Vue.js contributors, experts and advocates.
 
@@ -18,14 +17,12 @@ I think all attendees would agree that each and every talk of the conference was
 VueConf 2017 kicked off at 9am with a keynote from Vue.js founder [Evan You](https://twitter.com/youyuxi). His talk recapped the history of Vue, which began as a humble idea for a lightweight UI library way back in 2013. He told of how Vue gained unexpected attention on the front-page of Hacker News, and later a tweet from Laravel creator Taylor Otwell gave the project some serious traction.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Hello from <a href="https://twitter.com/hashtag/vueconf2017?src=hash">#vueconf2017</a> ! <a href="https://t.co/26hTHsMpWE">pic.twitter.com/26hTHsMpWE</a></p>&mdash; Sebastian Ślęczka (@sevastijan_me) <a href="https://twitter.com/sevastijan_me/status/877834323767853056">June 22, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <!--more-->
 
 Evan then discussed the more recent achievements of Vue, including the success of ecosystem projects like Nuxt.js, and the dizzying heights that Vue itself has reached as the second most-starred JavaScript project on Github of all time, recently surpassing Angular 1.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="fr" dir="ltr">Vue.js beat Angular 1.* <a href="https://twitter.com/hashtag/vueconf2017?src=hash">#vueconf2017</a> <a href="https://t.co/WTQD60dJjv">pic.twitter.com/WTQD60dJjv</a></p>&mdash; Tomasz Pawlisiak (@pawlisiak) <a href="https://twitter.com/pawlisiak/status/877789105203011584">June 22, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 His talk then introduced some upcoming features for Vue in version 2.4, including more server-side rendering performance improvements, and support for server-side rendering async components which will allow for better use of Webpack's code splitting features. 
 
@@ -38,7 +35,6 @@ Evan also discussed the state of projects from the Vue ecosystem including the u
 [Callum Macrae](https://twitter.com/callumacrae) is a front end developer at UK company Samknows. His talk centered around an eye-opening demonstration of how screen readers interpret single page apps, highlighting how Vue components often fail to include necessary accessibility features.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Interesting takeaways on accessibility for SPAs <a href="https://twitter.com/callumacrae">@callumacrae</a> <a href="https://twitter.com/VueConf">@VueConf</a> <a href="https://twitter.com/hashtag/vueconf2017?src=hash">#vueconf2017</a> aria-live <a href="https://t.co/afUQHEwSER">pic.twitter.com/afUQHEwSER</a></p>&mdash; Rachelle Ragasa (@rachellejragasa) <a href="https://twitter.com/rachellejragasa/status/877827444706746369">June 22, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 As Callum pointed out, there are many disabled internet users who are blind or have dyslexia, and rely on screen readers to navigate the web. As developers, we can save them a great deal of time and frustration by paying heed to these matters.
 
@@ -59,7 +55,6 @@ As he explained, code splitting allows your app's code to be built into separate
 Webpack concepts are notoriously difficult to understand, but you wouldn't know it from Sean's talk. He was able to make the topic both highly informative and very entertaining.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Short sum up about how easy code splitting with <a href="https://twitter.com/hashtag/Webpack?src=hash">#Webpack</a>  and <a href="https://twitter.com/hashtag/VueJS?src=hash">#VueJS</a> is. <a href="https://twitter.com/hashtag/vueconf2017?src=hash">#vueconf2017</a>  thx <a href="https://twitter.com/TheLarkInn">@TheLarkInn</a> <a href="https://t.co/Q0LO1UYjUs">pic.twitter.com/Q0LO1UYjUs</a></p>&mdash; Aleksej 🇨🇭 in 🇵🇱 (@aleksejdix) <a href="https://twitter.com/aleksejdix/status/877843334051446784">June 22, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 I found Sean's talk particularly thought-provoking so I'm planning to do a more detailed article which will deep-dive into some of the code splitting concepts Sean discussed. Jump on the [Vue.js Developers newsletter](/newsletter) if you want to be notified about it.
 
@@ -70,7 +65,6 @@ Just before lunch on day two of the conference, [Blake Newman](https://twitter.c
 Blake is a core contributor to the Vue.js project and did pioneering work on Vue.js progressive web apps with his former employer Sainsbury's in the UK.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Put your seatbealt on, I see some buzzwords 😅<a href="https://twitter.com/hashtag/vueconf2017?src=hash">#vueconf2017</a> <a href="https://t.co/TCMfDUxmyh">pic.twitter.com/TCMfDUxmyh</a></p>&mdash; Matej Nemček ☯ 巨头 (@yangWao) <a href="https://twitter.com/yangWao/status/878208133377609728">June 23, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 Blake explained how in a regular PWA, offline support is achieved by using a service worker to cache HTTP requests from the app, while the user is still connected to the internet. These cached requests can be restored when the user is offline again, allowing them to access resources and still see meaningful state in their app.
 
@@ -83,7 +77,6 @@ The last speaker on the VueConf 2017 schedule was [Sarah Drasner](https://twitte
 Her talk began by making the case for animation on the web. She explained how animation can give a seamless flow to a user's experience that will increase engagement, and how animation can help reduce the anxieties experienced from latency.
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Finally <a href="https://twitter.com/sarah_edo">@sarah_edo</a> on stage <a href="https://twitter.com/VueConf">@VueConf</a> telling about animations with <a href="https://twitter.com/vuejs">@vuejs</a> <br>Awesome stuff. <a href="https://twitter.com/hashtag/VueConf2017?src=hash">#VueConf2017</a> <a href="https://t.co/wpORPdSHHz">pic.twitter.com/wpORPdSHHz</a></p>&mdash; codebryo (@Codebryo) <a href="https://twitter.com/Codebryo/status/878263125082087424">June 23, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 Sarah believes Vue.js is an ideal framework for web animation. Firstly, there's the in-built `transition` component which gives developers hooks into UI element lifecycles that can provide detailed triggers for animation events. 
 
@@ -98,19 +91,15 @@ Sarah's talk was highly visual and she showed many examples of animations that w
 The organisers of the event, Wrocław web development agency [Monterail](https://twitter.com/monterail), did a great job of making the conference attendees feel welcome in their beautiful city. They even brewed beer for the occassion!
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">That&#39;s a nice surprise!! <a href="https://twitter.com/hashtag/vueconf2017?src=hash">#vueconf2017</a> Thank you <a href="https://twitter.com/monterail">@monterail</a> ! The pale ale is delicious! <a href="https://t.co/vL6445Tbxb">pic.twitter.com/vL6445Tbxb</a></p>&mdash; Valentin Vieriu (@valentinvieriu) <a href="https://twitter.com/valentinvieriu/status/877916822934347777">June 22, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 ### Plenty of Vue puns
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Puns aplenty <a href="https://twitter.com/VueConf">@VueConf</a> :) <a href="https://twitter.com/hashtag/vueconf2017?src=hash">#vueconf2017</a> <a href="https://t.co/hciCtntNMr">pic.twitter.com/hciCtntNMr</a></p>&mdash; Kamen Bundev (@bundyo) <a href="https://twitter.com/bundyo/status/877886152103120896">June 22, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">At <a href="https://twitter.com/VueConf">@VueConf</a> we hace vuehito instead of mohito 🍸 <a href="https://t.co/bNuP3jGCnW">pic.twitter.com/bNuP3jGCnW</a></p>&mdash; Ed (@posva) <a href="https://twitter.com/posva/status/877953580677726209">June 22, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 ### This guy's Vue beard
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Despite having I&#39;m pretty sure the only  Vue.js themed beard at <a href="https://twitter.com/VueConf">@VueConf</a>, I still didn&#39;t manage to walk away with a shirt :( <a href="https://twitter.com/hashtag/vueconf2017?src=hash">#vueconf2017</a> <a href="https://t.co/9e8Wma83hr">pic.twitter.com/9e8Wma83hr</a></p>&mdash; Nathan Chere (@nathanchere) <a href="https://twitter.com/nathanchere/status/878309753465819137">June 23, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 > *Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](http://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_vcf)*
