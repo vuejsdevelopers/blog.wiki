@@ -1,3 +1,4 @@
+- [3 Code Splitting Patterns For VueJS and Webpack](https://github.com/vuejsdevelopers/blog/wiki/3-Code-Splitting-Patterns-For-VueJS-and-Webpack)
 - [4 Things Vue.js Got Right](https://github.com/vuejsdevelopers/blog/wiki/4-Things-Vue.js-Got-Right)
 - [4 Ways To Boost Your Vue.js App With Webpack](https://github.com/vuejsdevelopers/blog/wiki/4-Ways-To-Boost-Your-Vue.js-App-With-Webpack)
 - [5 Great Talks From VueConf 2017, The First Vue.js Conference](https://github.com/vuejsdevelopers/blog/wiki/5-Great-Talks-From-VueConf-2017,-The-First-Vue.js-Conference)
