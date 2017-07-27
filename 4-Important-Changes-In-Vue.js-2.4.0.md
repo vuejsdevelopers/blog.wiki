@@ -45,8 +45,6 @@ export default {
 </script>
 ```
 
-<!--more-->
-
 By using Webpack's dynamic `import` function, `AsyncComponent` would be loaded by AJAX from the server after the page loads. The downside is that while it's loading the user will likely only see a spinner or blank space.
 
 This can be improved with server-side rendering, since the async component markup would be rendered on the initial page load, which is going to be a lot better for UX than a spinner or blank space. 
@@ -71,14 +69,12 @@ As of Vue 2.4.0, async components will be included in the SSR output so you can 
 
 One annoying thing about props is that they can only be passed from parent to child. This means if you have deeply nested components you wanted to pass data to, you have to bind the data as props to each of the intermediary components as well:
 
-{%raw%}
 ```html
 <parent-component :passdown="passdown">
   <child-component :passdown="passdown">
     <grand-child-component :passdown="passdown">
       Finally, here's where we use {{ passdown }}!
 ```
-{%endraw%}
 
 That's not so bad for one or two props, but in a real project you may have many, many more to pass down.
 
@@ -94,7 +90,6 @@ Say we bind two attributes on a component. This component needs attribute `propa
 
 In Vue < 2.4.0, any bound attribute not registered as a prop would simply be rendered as a normal HTML attribute. So if your component definition looks like this:
 
-{%raw%}
 ```html
 <template>
   <div>{{ propa }}</div>
@@ -105,7 +100,6 @@ export default {
 }
 </script>
 ```
-{%endraw%}
 
 It'll render like this:
 
@@ -134,7 +128,6 @@ This obscures the intended functionality of the component and makes it hard to k
 
 `propb` doesn't disappear, though, it's still available to the component in the instance property `$attrs` (which has also been added in Vue 2.4.0). This instance property contains any bound attributes not registered as props: 
 
-{%raw%}
 ```html
 <template>
   <div>
@@ -149,7 +142,6 @@ This obscures the intended functionality of the component and makes it hard to k
   }
 </script>
 ```
-{%endraw%}
 
 Imagine you need to pass hundreds of props from a parent down through several layers of nested components. This feature would allow each intermediary component template to be declared much more concisely in the parent-scope:
 
