@@ -16,7 +16,7 @@ In this article I'll show you how to prepare your component so that it can be pa
 
 I've created this simple clock component which I'm going to publish on NPM. Maybe it's not the coolest component you've ever seen, but it's good enough for demonstration.
 
-![Vue Clock Demo](/images/posts/component_npm_01.gif)
+![Vue Clock Demo](https://vuejsdevelopers.com/images/posts/component_npm_01.gif)
 
 Here's the component file. There's nothing too special here, but note that I'm importing the *moment* library in order to format the time. It's important to exclude dependencies from your package, which we'll look at shortly.
 
@@ -314,7 +314,7 @@ Now that my component is set up correctly, it's ready to be published on NPM. I 
 
 Here's the result:
 
-![Published component on NPM](/images/posts/component_npm_02.png)
+![Published component on NPM](https://vuejsdevelopers.com/images/posts/component_npm_02.png)
 
 - [Github code](http://github.com/anthonygore/vue-clock-simple)
 - [NPM page](https://www.npmjs.com/package/vue-clock-simple)
