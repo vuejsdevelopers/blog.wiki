@@ -4,6 +4,7 @@
 - [4 Ways To Boost Your Vue.js App With Webpack](https://github.com/vuejsdevelopers/blog/wiki/4-Ways-To-Boost-Your-Vue.js-App-With-Webpack)
 - [5 Great Talks From VueConf 2017, The First Vue.js Conference](https://github.com/vuejsdevelopers/blog/wiki/5-Great-Talks-From-VueConf-2017,-The-First-Vue.js-Conference)
 - [7 Ways To Define A Component Template in Vue.js](https://github.com/vuejsdevelopers/blog/wiki/7-Ways-To-Define-A-Component-Template-in-Vue.js)
+- [Avoid This Common Anti-Pattern In Full-Stack Vue/Laravel Apps](https://github.com/vuejsdevelopers/blog/wiki/Avoid-This-Common-Anti-Pattern-In-Full-Stack-Vue-Laravel-Apps)
 - [Code Splitting With Vue.js And Webpack](https://github.com/vuejsdevelopers/blog/wiki/Code-Splitting-With-Vue.js-And-Webpack)
 - [Critical CSS and Webpack: Automatically Minimize Render-Blocking CSS](https://github.com/vuejsdevelopers/blog/wiki/Critical-CSS-and-Webpack:-Automatically-Minimize-Render-Blocking-CSS)
 - [Don't Forget Browser Button UX In Your Vue.js App](https://github.com/vuejsdevelopers/blog/wiki/Don't-Forget-Browser-Button-UX-In-Your-Vue.js-App)
