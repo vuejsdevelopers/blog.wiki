@@ -1,4 +1,4 @@
-
+![](https://d33wubrfki0l68.cloudfront.net/c7ca3a7288344ed99a7fead2464bab0e64f94916/66ade/images/posts/ajax_recipes.jpg)
 
 If you ask two Vue.js developers "what the best way is to use AJAX in an app?", you'll get three different opinions.
  
