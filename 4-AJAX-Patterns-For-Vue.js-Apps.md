@@ -13,6 +13,8 @@ In this article, I'll show you four places you can implement AJAX in a Vue app:
 
 I'll explain each approach, give an example, and cover the pros and cons as well.
 
+*Note: this article was originally posted [here on the Vue.js Developers blog](https://vuejsdevelopers.com/2017/08/28/vue-js-ajax-recipes/?jsdojo_id=gbw_var) on 2017/08/27*
+
 ## 1. Root instance
 
 With this architecture, you issue all your AJAX requests from the root instance, and store all state there too. If any sub components need data, it will come down as props. If sub components need refreshed data, a custom event will be used to prompt the root instance to request it.
