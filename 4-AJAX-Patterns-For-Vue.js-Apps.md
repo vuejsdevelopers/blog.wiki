@@ -204,3 +204,5 @@ AJAX can then be used more appropriately for subsequent data fetches.
 If you're interested in learning more about this architecture, check out my article [Avoid This Common Anti-Pattern In Full-Stack Vue/Laravel Apps](https://vuejsdevelopers.com/2017/08/06/vue-js-laravel-full-stack-ajax/).
 
 > Thanks to [React AJAX Best Practices](http://andrewhfarmer.com/react-ajax-best-practices/) by Andrew H Farmer for inspiration.
+
+*Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](https://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_var)*
