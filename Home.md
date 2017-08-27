@@ -1,4 +1,5 @@
 - [3 Code Splitting Patterns For VueJS and Webpack](https://github.com/vuejsdevelopers/blog/wiki/3-Code-Splitting-Patterns-For-VueJS-and-Webpack)
+- [4 AJAX Patterns For Vue.js Apps](https://github.com/vuejsdevelopers/blog/wiki/4-AJAX-Patterns-For-Vue.js-Apps)
 - [4 Important Changes In Vue.js 2.4.0](https://github.com/vuejsdevelopers/blog/wiki/4-Important-Changes-In-Vue.js-2.4.0)
 - [4 Things Vue.js Got Right](https://github.com/vuejsdevelopers/blog/wiki/4-Things-Vue.js-Got-Right)
 - [4 Ways To Boost Your Vue.js App With Webpack](https://github.com/vuejsdevelopers/blog/wiki/4-Ways-To-Boost-Your-Vue.js-App-With-Webpack)
