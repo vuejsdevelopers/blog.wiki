@@ -61,8 +61,6 @@ This command creates a file, *index.html* with some simple markup. Feel free to 
 </html>
 ```
 
-<!--more-->
-
 Most of our dependencies are included via content delivery networks (CDNs) including Bootstrap, Vue and Cloudinary JavaScript SDK. We also include a `style.css` and `script.js` files, which we will need to create.
 
 There are three bootstrap-generated rows:
