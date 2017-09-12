@@ -1,3 +1,4 @@
+![](https://image.ibb.co/fJB6wv/cloudinary.jpg)
 Cloudinary offers an interesting feature: the ability to generate images from PDF files and pages. With Cloudinary, you can create thumbnail images of your documents for previewing purposes. It's useful when you don't want to grant user access to the content, but need to give them a sneak peek of what they're missing if they haven’t downloaded the PDF yet.
 
 In this blog, we will share a hands-on example for building such solutions using Cloudinary. Here are the tools you’ll need:
