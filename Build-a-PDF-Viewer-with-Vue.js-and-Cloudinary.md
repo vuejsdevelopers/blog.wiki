@@ -222,3 +222,5 @@ To even get more strict with the PDF contents, you can use Cloudinary’s overla
 ## Conclusion
 
 Cloudinary offers a lot more functionality for generating image previews and thumbnails from a PDF. Learn more about more about Cloudinary’s [image manipulation](http://cloudinary.com/documentation/image_transformation_reference) capabilities, [sign up for free](https://cloudinary.com/users/register/free) to start using these features.
+
+*Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](https://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_pvc)*
