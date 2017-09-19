@@ -1,12 +1,3 @@
----
-layout: post
-title:  "5 Vuex Plugins For Your Next VueJS Project"
-description: "Here are five super-cool feature that you can easily add to your next Vue.js project with a Vuex plugin."
-date:   2017-09-11
-banner_image: posts/vuex_plugins.jpg
-tags: [vue.js,vuex,plugins]
----
-
 There are a lot of good reasons to use Vuex to manage the state of your Vue.js app. For one, it's really easy to add super-cool features with a Vuex plugin. Developers in the Vuex community have created a tonne of free plugins for you to use, with many of the features you can imagine, and some you may not have imagined.
 
 In this article, I will show you five feature that you can easily add to your next project with a Vuex plugin.
@@ -25,7 +16,7 @@ In this article, I will show you five feature that you can easily add to your ne
 
 A good use case for this would be a shopping cart: if the user accidentally closes a tab, they can reopen it with the page state intact.
 
-![](/images/posts/vuex_plugins_01.gif)
+![](tutorials/vue.js/vuex/vuex_plugins_01.gif)
 
 ## 2. Syncing tabs/windows
 
