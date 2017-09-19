@@ -4,6 +4,7 @@
 - [4 Things Vue.js Got Right](https://github.com/vuejsdevelopers/blog/wiki/4-Things-Vue.js-Got-Right)
 - [4 Ways To Boost Your Vue.js App With Webpack](https://github.com/vuejsdevelopers/blog/wiki/4-Ways-To-Boost-Your-Vue.js-App-With-Webpack)
 - [5 Great Talks From VueConf 2017, The First Vue.js Conference](https://github.com/vuejsdevelopers/blog/wiki/5-Great-Talks-From-VueConf-2017,-The-First-Vue.js-Conference)
+- [5 Vuex Plugins For Your Next VueJS Project](https://github.com/vuejsdevelopers/blog/wiki/5-Vuex-Plugins-For-Your-Next-VueJS-Project)
 - [7 Ways To Define A Component Template in Vue.js](https://github.com/vuejsdevelopers/blog/wiki/7-Ways-To-Define-A-Component-Template-in-Vue.js)
 - [Avoid This Common Anti-Pattern In Full-Stack Vue/Laravel Apps](https://github.com/vuejsdevelopers/blog/wiki/Avoid-This-Common-Anti-Pattern-In-Full-Stack-Vue-Laravel-Apps)
 - [Build a PDF Viewer with Vue.js and Cloudinary](https://github.com/vuejsdevelopers/blog/wiki/Build-a-PDF-Viewer-with-Vue.js-and-Cloudinary)
