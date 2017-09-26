@@ -29,6 +29,7 @@
 - [What's The Deal With Vue's Virtual DOM?](https://github.com/vuejsdevelopers/blog/wiki/What's-The-Deal-With-Vue's-Virtual-DOM%3F)
 - [What I Learned About VueJS From Building A Chrome Extension](https://github.com/vuejsdevelopers/blog/wiki/What-I-Learned-About-VueJS-From-Building-A-Chrome-Extension)
 - [When VueJS Can't Help You](https://github.com/vuejsdevelopers/blog/wiki/When-VueJS-Can't-Help-You)
+- [Why You Should Avoid Vue.js DOM Templates](https://github.com/vuejsdevelopers/blog/wiki/Why-You-Should-Avoid-Vue.js-DOM-Templates)
 - [WTF is Vuex? A Beginner's Guide To Vue's Application Data Store](https://github.com/vuejsdevelopers/blog/wiki/WTF-is-Vuex%3F-A-Beginner's-Guide-To-Vue's-Application-Data-Store)
 
 
