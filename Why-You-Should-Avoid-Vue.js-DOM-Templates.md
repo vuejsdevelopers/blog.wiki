@@ -1,3 +1,5 @@
+![](https://d33wubrfki0l68.cloudfront.net/d10d92dd27c7cb155f366e6b481865464ba9020a/4797b/images/posts/dom_template.jpg)
+
 It's a common practice for a Vue app to use the DOM as its template, as it's the quickest and easiest architecture to set up.
 
 This practice comes with a few catches, however, that make it an undesirable choice for any serious project. For example, the markup you write for a DOM template is not always what you get when your app runs.
