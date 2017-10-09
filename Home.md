@@ -14,6 +14,7 @@
 - [Drop jQuery From Your Bootstrap Project (And Replace it with Vue.js!)](https://github.com/vuejsdevelopers/blog/wiki/Drop-jQuery-From-Your-Bootstrap-Project-(And-Replace-it-with-Vue.js!))
 - [Extending VueJS Components](https://github.com/vuejsdevelopers/blog/wiki/Extending-VueJS-Components)
 - [Faking Server-Side Rendering With Vue.js and Laravel](https://github.com/vuejsdevelopers/blog/wiki/Faking-Server-Side-Rendering-With-Vue.js-and-Laravel)
+- [Getting Your Head Around Vue.js Scoped Slots](https://github.com/vuejsdevelopers/blog/wiki/Getting-Your-Head-Around-Vue.js-Scoped-Slots)
 - [How To Publish Your Vue.js Component On NPM](https://github.com/vuejsdevelopers/blog/wiki/How-To-Publish-Your-Vue.js-Component-On-NPM)
 - [How To (Safely) Use A jQuery Plugin With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/How-To-(Safely)-Use-A-jQuery-Plugin-With-Vue.js)
 - [Migrating A VueJS App To Vuex](https://github.com/vuejsdevelopers/blog/wiki/Migrating-A-VueJS-App-To-Vuex)
