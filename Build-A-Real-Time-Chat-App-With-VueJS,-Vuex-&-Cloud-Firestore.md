@@ -1,3 +1,5 @@
+![](https://d33wubrfki0l68.cloudfront.net/da56f0cbdb622289f5d12d7bcf1cd45836ef0c96/339e5/images/posts/firestore.jpg)
+
 Last week Google's Firebase platform released a new product, _Cloud Firestore_. Much like the Firebase real-time database, it is a NoSQL-based cloud database that can be used to build real-time applications. It addresses some of the problems Firebase has, like writing complex queries. You can read more about its features [here](https://firebase.google.com/docs/firestore/).
 
 In this post, I'll be building a simple real-time chat application called *Firechat* which uses Vue and Vuex, and the new Cloud Firestore. I'll look at how to integrate Firestore into a Vue.js application and some best practices with Vuex. You can get the final source code [here on Github](https://github.com/lmiller1990/firestore-vue-chat).
@@ -42,7 +44,7 @@ Then click "Add Firebase to your web app".
 
 Grab the `config` object and create a file called `config.js` under `src` like below. Select "test mode" - that'll be fine for learning Firestore. It means your database will be public, so don't share the link on the internet anywhere.
 
-![](/images/posts/firestore_03.png)
+![](https://d33wubrfki0l68.cloudfront.net/9ff9b24e5f8095a8d47a41663aaf0da80bf33d5c/0fdb1/images/posts/firestore_03.png)
 
 ```js
 const config = {
@@ -59,7 +61,7 @@ export default config
 
 Head back to Firebase, and under the database tab, click "Try Firestore Beta" and "Start in Test Mode", which will take you to a UI where you view the database as it changes in real time.
 
-![](/images/posts/firestore_04.png)
+![](https://d33wubrfki0l68.cloudfront.net/d2bfedd2adf0f825de19db2d87857a0a27f6edf4/5c3a3/images/posts/firestore_04.png)
 
 ## Setup Firestore with Vuex
 
@@ -554,7 +556,7 @@ methods: {
 
 If everything went well, you should be able to click the "GET" button and see the following:
 
-![](/images/posts/firestore_05.png)
+![](https://d33wubrfki0l68.cloudfront.net/76ecd32ba0b8a0614a87152681b991107e96febe/fc5a8/images/posts/firestore_05.png)
 
 ## Fetching Messages in Real Time
 
@@ -617,7 +619,7 @@ const mutations = {
 
 That should be enough to display the messages! Try refreshing, grabbing the data and you should see something like this.
 
-![](/images/posts/firestore_06.png)
+![](https://d33wubrfki0l68.cloudfront.net/7d7f6a10900ea3182a6fe822e984a182d9183383/65800/images/posts/firestore_06.png)
 
 ## Sending A Message In Real Time
 
@@ -705,7 +707,7 @@ We simply update the `messages` property, with all the existing ones, plus the n
 
 This should be enough to get the application working real-time! Try opening another browser and send some messages - they should be received real-time in any other clients.
 
-![](/images/posts/firestore_07.png)
+![](https://d33wubrfki0l68.cloudfront.net/0762827b63e550f35f4f5f852e33b67587f20dee/1aed0/images/posts/firestore_07.png)
 
 ## Conclusion and Improvements
 
