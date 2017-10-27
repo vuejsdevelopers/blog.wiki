@@ -1,3 +1,5 @@
+![](https://d33wubrfki0l68.cloudfront.net/056906b7fa9c50fe452e95daaa326d38630f58c2/c7bc3/images/posts/masonary_grid.png)
+
 To keep your product revelant in the market, you should be building [Progressive Web Apps (PWA)](https://developers.google.com/web/fundamentals/getting-started/codelabs/your-first-pwapp/). Consider these [testimonies](https://developers.google.com/web/showcase/) on conversion rates, provided by leading companies, such as Twitter, Forbes, AliExpress, Booking.com and others. This article doesn't go into background, history or principles surrounding PWA. Instead we want to show a practical approach to building a progressive web app using the Vue.js library.
 
 > *Note: this article was originally posted [here on the Vue.js Developers blog](https://vuejsdevelopers.com/2017/10/09/vue-js-masonary-grid/?jsdojo_id=gbw_ofm) on 2017/10/09*
