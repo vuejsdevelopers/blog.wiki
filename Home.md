@@ -19,6 +19,7 @@
 - [How To Publish Your Vue.js Component On NPM](https://github.com/vuejsdevelopers/blog/wiki/How-To-Publish-Your-Vue.js-Component-On-NPM)
 - [How To (Safely) Use A jQuery Plugin With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/How-To-(Safely)-Use-A-jQuery-Plugin-With-Vue.js)
 - [Migrating A VueJS App To Vuex](https://github.com/vuejsdevelopers/blog/wiki/Migrating-A-VueJS-App-To-Vuex)
+- [Offline First Masonry Grid Showcase with Vue](https://github.com/vuejsdevelopers/blog/wiki/Offline-First-Masonry-Grid-Showcase-with-Vue)
 - [Pre-Render A Vue.js App (With Node Or Laravel)](https://github.com/vuejsdevelopers/blog/wiki/Pre-Render-A-Vue.js-App-(With-Node-Or-Laravel))
 - [React or Vue: Which Javascript UI Library Should You Be Using?](https://github.com/vuejsdevelopers/blog/wiki/React-or-Vue:-Which-Javascript-UI-Library-Should-You-Be-Using%3F)
 - [Reactivity In Vue.js (And Its Pitfalls)](https://github.com/vuejsdevelopers/blog/wiki/Reactivity-In-Vue.js-(And-Its-Pitfalls))
