@@ -8,6 +8,7 @@
 - [7 Ways To Define A Component Template in Vue.js](https://github.com/vuejsdevelopers/blog/wiki/7-Ways-To-Define-A-Component-Template-in-Vue.js)
 - [Avoid This Common Anti-Pattern In Full-Stack Vue/Laravel Apps](https://github.com/vuejsdevelopers/blog/wiki/Avoid-This-Common-Anti-Pattern-In-Full-Stack-Vue-Laravel-Apps)
 - [Build A PDF Viewer with Vue.js and Cloudinary](https://github.com/vuejsdevelopers/blog/wiki/Build-a-PDF-Viewer-with-Vue.js-and-Cloudinary)
+- [Build A Collapsible Tree Menu With Vue.js Recursive Components](https://github.com/vuejsdevelopers/blog/wiki/Build-A-Collapsible-Tree-Menu-With-Vue.js-Recursive-Components)
 - [Build A Real Time Chat App With VueJS, Vuex & Cloud Firestore](https://github.com/vuejsdevelopers/blog/wiki/Build-A-Real-Time-Chat-App-With-VueJS,-Vuex-&-Cloud-Firestore)
 - [Code Splitting With Vue.js And Webpack](https://github.com/vuejsdevelopers/blog/wiki/Code-Splitting-With-Vue.js-And-Webpack)
 - [Critical CSS and Webpack: Automatically Minimize Render-Blocking CSS](https://github.com/vuejsdevelopers/blog/wiki/Critical-CSS-and-Webpack:-Automatically-Minimize-Render-Blocking-CSS)
