@@ -15,8 +15,7 @@ Recursive components are useful for displaying comments on a blog, nested menus,
 
 To give you a demonstration of how to use recursive components effectively, I'll go through the steps of building an expandable/contractable tree menu. Here's the finished product in a Codepen, try it out:
 
-<p data-height="265" data-theme-id="0" data-slug-hash="PJKNqa" data-default-tab="result" data-user="anthonygore" data-embed-version="2" data-pen-title="Vue.js Expandable Tree Menu (Recursive Components)" class="codepen">See the Pen <a href="https://codepen.io/anthonygore/pen/PJKNqa/">Vue.js Expandable Tree Menu (Recursive Components)</a> by Anthony (<a href="https://codepen.io/anthonygore">@anthonygore</a>) on <a href="https://codepen.io">CodePen</a>.</p>
-<script async src="https://production-assets.codepen.io/assets/embed/ei.js"></script>
+> See the Pen <a href="https://codepen.io/anthonygore/pen/PJKNqa/">Vue.js Expandable Tree Menu (Recursive Components)</a> by Anthony (<a href="https://codepen.io/anthonygore">@anthonygore</a>) on <a href="https://codepen.io">CodePen</a>
 
 > *Note: this article was originally posted [here on the Vue.js Developers blog](https://vuejsdevelopers.com/2017/10/23/vue-js-tree-menu-recursive-components/?jsdojo_id=hn_rec) on 2017/10/23*
 
