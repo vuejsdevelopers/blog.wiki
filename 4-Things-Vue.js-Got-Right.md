@@ -4,7 +4,7 @@ Whether you’re suffering from Javascript fatigue, ES anxiety, post-webpack str
 
 But the focus, simplicity and flexibility of Vue.js might just make it the hero you need. Coming a bit later to the game in 2014, Vue has had the advantage of being able to pick and choose from the best parts of its predecessors.
 
-> *Note: this article was originally posted [here on Medium](https://medium.com/js-dojo/4-things-vue-js-got-right-10820cc84004?jsdojo_id=gbw_4vr) on 2016/10/30*
+> *Note: this article was originally posted [here on Medium](https://medium.com/js-dojo/4-things-vue-js-got-right-10820cc84004?jsdojo_id=gbw_4vr) on 2016/11/14*
 
 ## Focus
 
