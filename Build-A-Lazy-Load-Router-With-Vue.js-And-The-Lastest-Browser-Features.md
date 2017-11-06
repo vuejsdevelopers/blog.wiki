@@ -7,7 +7,7 @@ In this article, I'll demonstrate how you can build a lazy-load router with Vue.
 
 Grab the finished code [here on Github](https://github.com/anthonygore/vue-dynamic-import).
 
-> *Note: this article was originally posted [here on Vue.js Developers Blog](https://vuejsdevelopers.com/2017/10/30/vue-js-dynamic-imports-lazy-load/?jsdojo_id=gbw_llcr) on 2016/10/30*
+> *Note: this article was originally posted [here on Vue.js Developers Blog](https://vuejsdevelopers.com/2017/10/30/vue-js-dynamic-imports-lazy-load/?jsdojo_id=gbw_llcr) on 2017/10/30*
 
 
 ## Static JavaScript module imports
