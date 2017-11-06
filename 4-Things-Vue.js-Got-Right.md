@@ -70,4 +70,4 @@ As a relatively late mover, Vue has been able to copy what works in other framew
 
 Vue is earning its place by being a great solution if not an original one.
 
-> *Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](https://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_llc)*
+> *Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](http://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_4vr)*
