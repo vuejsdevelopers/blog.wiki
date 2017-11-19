@@ -12,6 +12,7 @@
 - [Build A PDF Viewer with Vue.js and Cloudinary](https://github.com/vuejsdevelopers/blog/wiki/Build-a-PDF-Viewer-with-Vue.js-and-Cloudinary)
 - [Build A Real Time Chat App With VueJS, Vuex & Cloud Firestore](https://github.com/vuejsdevelopers/blog/wiki/Build-A-Real-Time-Chat-App-With-VueJS,-Vuex-&-Cloud-Firestore)
 - [Code Splitting With Vue.js And Webpack](https://github.com/vuejsdevelopers/blog/wiki/Code-Splitting-With-Vue.js-And-Webpack)
+- [Create A Vuex Undo Redo Plugin For VueJS](https://github.com/vuejsdevelopers/blog/wiki/Create-A-Vuex-Undo-Redo-Plugin-For-VueJS)
 - [Critical CSS and Webpack: Automatically Minimize Render-Blocking CSS](https://github.com/vuejsdevelopers/blog/wiki/Critical-CSS-and-Webpack:-Automatically-Minimize-Render-Blocking-CSS)
 - [Don't Forget Browser Button UX In Your Vue.js App](https://github.com/vuejsdevelopers/blog/wiki/Don't-Forget-Browser-Button-UX-In-Your-Vue.js-App)
 - [Drop jQuery From Your Bootstrap Project (And Replace it with Vue.js!)](https://github.com/vuejsdevelopers/blog/wiki/Drop-jQuery-From-Your-Bootstrap-Project-(And-Replace-it-with-Vue.js!))
