@@ -4,8 +4,7 @@ There are many benefits to centralizing your application state in a Vuex store. 
 
 In this article, I'll demonstrate how to create an undo/redo feature with Vuex, which works in a similar way to time-travel debugging. This feature could be used in a variety of scenarios from complex forms to browser-based games.
 
-You can check out the completed code [here on Github](https://github.com/anthonygore/vuex-undo-redo), and try a demo in this [Codepen](https://codepen.io/anthonygore/pen/NwGmqJ):
-
+You can check out the completed code [here on Github](https://github.com/anthonygore/vuex-undo-redo), and try a demo in this [Codepen](https://codepen.io/anthonygore/pen/NwGmqJ).
 
 I've also created the plugin as an NPM module called [vuex-undo-redo](https://github.com/anthonygore/vuex-undo-redo) if you'd like to use it in a project.
 
