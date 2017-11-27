@@ -33,6 +33,7 @@
 - [Using JSX with Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Using-JSX-with-Vue.js)
 - [Vue.js is easier to learn than jQuery](https://github.com/vuejsdevelopers/blog/wiki/Vue.js-is-easier-to-learn-than-jQuery)
 - [Vue.js Single-File JavaScript Components In The Browser](https://github.com/vuejsdevelopers/blog/wiki/Vue.js-Single-File-JavaScript-Components-In-The-Browser)
+- [Vuebnb: A Full-Stack Vue.js and Laravel App](https://github.com/vuejsdevelopers/blog/wiki/Vuebnb:-A-Full-Stack-Vue.js-and-Laravel-App)
 - [What’s New in Vue.js 2.0— Transitions](https://github.com/vuejsdevelopers/blog/wiki/What’s-New-in-Vue.js-2.0—-Transitions)
 - [What's The Deal With Vue's Virtual DOM?](https://github.com/vuejsdevelopers/blog/wiki/What's-The-Deal-With-Vue's-Virtual-DOM%3F)
 - [What I Learned About VueJS From Building A Chrome Extension](https://github.com/vuejsdevelopers/blog/wiki/What-I-Learned-About-VueJS-From-Building-A-Chrome-Extension)
