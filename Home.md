@@ -6,6 +6,7 @@
 - [5 Great Talks From VueConf 2017, The First Vue.js Conference](https://github.com/vuejsdevelopers/blog/wiki/5-Great-Talks-From-VueConf-2017,-The-First-Vue.js-Conference)
 - [5 Vuex Plugins For Your Next VueJS Project](https://github.com/vuejsdevelopers/blog/wiki/5-Vuex-Plugins-For-Your-Next-VueJS-Project)
 - [7 Ways To Define A Component Template in Vue.js](https://github.com/vuejsdevelopers/blog/wiki/7-Ways-To-Define-A-Component-Template-in-Vue.js)
+- [Advanced Server-Side Rendering With Laravel & Vue: Multi-Page App](https://github.com/vuejsdevelopers/blog/wiki/Advanced-Server-Side-Rendering-With-Laravel-&-Vue:-Multi-Page-App)
 - [Avoid This Common Anti-Pattern In Full-Stack Vue/Laravel Apps](https://github.com/vuejsdevelopers/blog/wiki/Avoid-This-Common-Anti-Pattern-In-Full-Stack-Vue-Laravel-Apps)
 - [Build A Collapsible Tree Menu With Vue.js Recursive Components](https://github.com/vuejsdevelopers/blog/wiki/Build-A-Collapsible-Tree-Menu-With-Vue.js-Recursive-Components)
 - [Build A Lazy-Load Router With Vue.js And The Latest Browser Features](https://github.com/vuejsdevelopers/blog/wiki/Build-A-Lazy-Load-Router-With-Vue.js-And-The-Lastest-Browser-Features)
