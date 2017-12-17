@@ -241,8 +241,10 @@ The big takeaway I hope you've gotten is that *Webpack is first and foremost a m
 ​
 For the next step, I recommend you go through the *Concepts* section of the Webpack Docs:
 ​
-> https://webpack.js.org/concepts/
+> [https://webpack.js.org/concepts/](https://webpack.js.org/concepts/)
 ​
+
 Good luck!
 ​
+
 > *Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](https://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_jwi)*
