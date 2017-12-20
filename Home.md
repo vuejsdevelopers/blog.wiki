@@ -34,6 +34,7 @@
 - [Use Any Javascript Library With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Use-Any-Javascript-Library-With-Vue.js)
 - [Using JSX with Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Using-JSX-with-Vue.js)
 - [Vue.js is easier to learn than jQuery](https://github.com/vuejsdevelopers/blog/wiki/Vue.js-is-easier-to-learn-than-jQuery)
+- [Vue.js Server-Side Rendering With Vue Router: Step-By-Step Guide](https://github.com/vuejsdevelopers/blog/wiki/Vue.js-Server-Side-Rendering-With-Vue-Router:-Step-By-Step-Guide)
 - [Vue.js Single-File JavaScript Components In The Browser](https://github.com/vuejsdevelopers/blog/wiki/Vue.js-Single-File-JavaScript-Components-In-The-Browser)
 - [Vuebnb: A Full-Stack Vue.js and Laravel App](https://github.com/vuejsdevelopers/blog/wiki/Vuebnb:-A-Full-Stack-Vue.js-and-Laravel-App)
 - [What’s New in Vue.js 2.0— Transitions](https://github.com/vuejsdevelopers/blog/wiki/What’s-New-in-Vue.js-2.0—-Transitions)
