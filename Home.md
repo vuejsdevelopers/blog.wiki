@@ -22,6 +22,7 @@
 - [Jargon Free Webpack Intro For VueJS Users](https://github.com/vuejsdevelopers/blog/wiki/Jargon-Free-Webpack-Intro-For-VueJS-Users)
 - [Getting Your Head Around Vue.js Scoped Slots](https://github.com/vuejsdevelopers/blog/wiki/Getting-Your-Head-Around-Vue.js-Scoped-Slots)
 - [How To Publish Your Vue.js Component On NPM](https://github.com/vuejsdevelopers/blog/wiki/How-To-Publish-Your-Vue.js-Component-On-NPM)
+- [How To Not Screw Up UX In A Single Page Application](https://github.com/vuejsdevelopers/blog/wiki/How-To-Not-Screw-Up-UX-In-A-Single-Page-Application)
 - [How To (Safely) Use A jQuery Plugin With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/How-To-(Safely)-Use-A-jQuery-Plugin-With-Vue.js)
 - [Migrating A VueJS App To Vuex](https://github.com/vuejsdevelopers/blog/wiki/Migrating-A-VueJS-App-To-Vuex)
 - [Offline First Masonry Grid Showcase with Vue](https://github.com/vuejsdevelopers/blog/wiki/Offline-First-Masonry-Grid-Showcase-with-Vue)
