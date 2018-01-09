@@ -64,6 +64,10 @@ From looking at features of Vuebnb you will have a sense of some the topics cove
 - Setting up a best-practice development workflow for full-stack Vue/Laravel, including Webpack
 - Deploying full-stack app to production with a free Heroku app and a CDN to serve static assets
 
-If you're keen to get the book or find out more, join the *Vue.js Developers Newsletter* as I'll make an announcement there when it is released.
+**UPDATE: I'm happy to announce the book has now been published!**
+
+**[Get Full-Stack Vue.js 2 and Laravel 5 by Anthony Gore (Packt Publishing, 2017)](https://www.packtpub.com/application-development/full-stack-vuejs-2-and-laravel-5)**
+
+**PS. If you're interested in picking up a copy, use the promo code FSVUE15 to get 15% off RRP for the printed edition 😎**
 
 > *Get the latest Vue.js articles, tutorials and cool projects in your inbox with the [Vue.js Developers Newsletter](https://vuejsdevelopers.com/newsletter/?jsdojo_id=gbw_vbb)*
