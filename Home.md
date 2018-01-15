@@ -20,6 +20,7 @@
 - [Extending VueJS Components](https://github.com/vuejsdevelopers/blog/wiki/Extending-VueJS-Components)
 - [Faking Server-Side Rendering With Vue.js and Laravel](https://github.com/vuejsdevelopers/blog/wiki/Faking-Server-Side-Rendering-With-Vue.js-and-Laravel)
 - [Jargon Free Webpack Intro For VueJS Users](https://github.com/vuejsdevelopers/blog/wiki/Jargon-Free-Webpack-Intro-For-VueJS-Users)
+- [Managing User Permissions in a VueJS App](https://github.com/vuejsdevelopers/blog/wiki/Managing-User-Permissions-in-a-VueJS-App)
 - [Getting Started With TDD and Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Getting-Started-With-TDD-and-Vue.js)
 - [Getting Your Head Around Vue.js Scoped Slots](https://github.com/vuejsdevelopers/blog/wiki/Getting-Your-Head-Around-Vue.js-Scoped-Slots)
 - [How To Publish Your Vue.js Component On NPM](https://github.com/vuejsdevelopers/blog/wiki/How-To-Publish-Your-Vue.js-Component-On-NPM)
