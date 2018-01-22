@@ -16,16 +16,124 @@ For demonstration, I will use an example from [Use a Render Prop!](https://cdb.R
 
 First the SFC:
 
-<script src="https://gist.github.com/darrenjennings/2a726fce150831acbe2a8d1d6d2bf3d5.js"></script>
+```javascript
+<template>
+  <div id="app">
+    <Mouse :render="__render"/>
+  </div>
+</template>
+
+<script>
+import Mouse from "./Mouse.js";
+export default {
+  name: "app",
+  components: {
+    Mouse
+  },
+  methods: {
+    __render({ x, y }) {
+      return (
+        <h1>
+          The mouse position is ({x}, {y})
+        </h1>
+      );
+    }
+  }
+};
+</script>
+<style>
+* {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+}
+</style>
+```
 
 
 Here in our parent `App.vue`, the `Mouse` component will be our child component. Inside `Mouse.js` we will call our `renderProp` function callback inside the render method. I've mixed JSX inside the SFC's `methods` section as you can't use jsx inside `template`. Here's our `Mouse` component:
 
-<script src="https://gist.github.com/darrenjennings/ca3e75aa18c3cdb9a221126fe33eb2b3.js"></script>
+```javascript
+const Mouse = {
+  name: "Mouse",
+  props: {
+    render: {
+      type: Function,
+      required: true
+    }
+  },
+  data() {
+    return {
+      x: 0,
+      y: 0
+    };
+  },
+  methods: {
+    handleMouseMove(event) {
+      this.x = event.clientX;
+      this.y = event.clientY;
+    }
+  },
+  render(h) {
+    return (
+      <div style={{ height: "100%" }} onMousemove={this.handleMouseMove}>
+        {this.$props.render(this)}
+      </div>
+    );
+  }
+};
+
+export default Mouse;
+```
 
 Yes this is a **Vue** component, not React. Compared with the React version:
 
-<script src="https://gist.github.com/mjackson/adcf78765c36dd5fc63d6ab3a7414cdd.js"></script>
+```javascript
+import React from 'react'
+import ReactDOM from 'react-dom'
+import PropTypes from 'prop-types'
+
+// Instead of using a HOC, we can share code using a
+// regular component with a render prop!
+class Mouse extends React.Component {
+  static propTypes = {
+    render: PropTypes.func.isRequired
+  }
+
+  state = { x: 0, y: 0 }
+
+  handleMouseMove = (event) => {
+    this.setState({
+      x: event.clientX,
+      y: event.clientY
+    })
+  }
+
+  render() {
+    return (
+      <div style={{ height: '100%' }} onMouseMove={this.handleMouseMove}>
+        {this.props.render(this.state)}
+      </div>
+    )
+  }
+}
+
+const App = React.createClass({
+  render() {
+    return (
+      <div style={{ height: '100%' }}>
+        <Mouse render={({ x, y }) => (
+          // The render prop gives us the state we need
+          // to render whatever we want here.
+          <h1>The mouse position is ({x}, {y})</h1>
+        )}/>
+      </div>
+    )
+  }
+})
+
+ReactDOM.render(<App/>, document.getElementById('app'))
+```
 
 Some differences between the two:
 
@@ -35,7 +143,7 @@ Some differences between the two:
 - The obvious Vue differences such as components are just objects, not javascript classes, there is no "setState" as it converts it's Reactive data properties (the corollary to React's state) to getter/setters using Object.defineProperty.
 - `onMouseMove` vs `onMousemove` 💣
 
-<iframe src="https://codesandbox.io/embed/q9zm2j1jr9" style="width:100%; height:500px; border:0; border-radius: 4px; overflow:hidden;" sandbox="allow-modals allow-forms allow-popups allow-scripts allow-same-origin"></iframe>
+[Check it out in codesandbox](https://codesandbox.io/embed/q9zm2j1jr9)
 
 *Vue Render Prop*
 
@@ -43,14 +151,13 @@ So there you go, a fairly similar and transferable component design.
 
 ## Scoped Slots
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">In case you are wondering what's the equivalent pattern in Vue, it's called scoped slots (and if using JSX it works the same as React)</p>&mdash; Evan You (@youyuxi) <a href="https://twitter.com/youyuxi/status/912422434300710912?ref_src=twsrc%5Etfw">September 25, 2017</a></blockquote>
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+![Evan You tweet](https://i.imgur.com/jfyegSp.png)
 
 *Vue creator Evan You on render props.*
 
 If you were to do "render props" with templates, a similar design would be to use scoped slots and would look something like this:
 
-<iframe src="https://codesandbox.io/embed/5vxn0nzj0l" style="width:100%; height:500px; border:0; border-radius: 4px; overflow:hidden;" sandbox="allow-modals allow-forms allow-popups allow-scripts allow-same-origin"></iframe>
+[Check it out in codesandbox](https://codesandbox.io/embed/5vxn0nzj0l)
 
 *Vue Scoped slots are powerful when using templates.*
 
