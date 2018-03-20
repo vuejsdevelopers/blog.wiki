@@ -68,7 +68,7 @@ Vue.filter('nameOfAwesomeFilter', s => {
 });
 ```
 
-The example above would then let us use the filter like so: {%raw%} ```{{ boringValue | nameOfAwesomeFilter }}```{%endraw%}. You could also use it in a bind: {%raw%}```v-bind:label="boringValue | nameOfAwesomeFilter"```{%endraw%}. Also note I'm using a fancy (i.e. hipster) arrow function here and that's totally not something you need to do as well.
+The example above would then let us use the filter like so:  ```{{ boringValue | nameOfAwesomeFilter }}```. You could also use it in a bind: ```v-bind:label="boringValue | nameOfAwesomeFilter"```. Also note I'm using a fancy (i.e. hipster) arrow function here and that's totally not something you need to do as well.
 
 For the first filter, we'll define one called date:
 
@@ -104,7 +104,7 @@ Vue.filter('number', s =>  {
 });
 ```
 
-We've made use of the NumberFormat object with all its defaults. As with the DateTimeFormat object, you have options here too. In our demo, this returns (again, for an American): "We've had 3,232 accident free days!". In other locales you may see: "We've had 3 232 accident free days!" As before, making use of the filter is simple: {%raw%}```<p>We've had {{ accidentFree | number }} accident free days!</p>```{%endraw%}
+We've made use of the NumberFormat object with all its defaults. As with the DateTimeFormat object, you have options here too. In our demo, this returns (again, for an American): "We've had 3,232 accident free days!". In other locales you may see: "We've had 3 232 accident free days!" As before, making use of the filter is simple: ```<p>We've had {{ accidentFree | number }} accident free days!</p>```
 
 Finally, let's look at currency formatting. Now, to be clear, this is currency formatting, not currency conversion. Please reread that sentence a few times. In order to do this, we use the NumberFormat but will specify the option to format it as a currency. Doing this requires two changes. 
 
