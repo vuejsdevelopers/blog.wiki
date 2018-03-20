@@ -93,7 +93,7 @@ Now comes a slightly tricky part. Our demo allows the user to enter new input fo
 Finally - we simply create an instance of DateTimeFormat and run format on it. By default, the DateTimeFormat object will use the current locale and format dates in a short form like so:
 2/20/2018. You can specify other formats and the [docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DateTimeFormat) over at MDN would be your best guide. Note that specifying options for the date requires specifying a locale, an issue we'll run into with currencies so make note of the solution there.
 
-Using the filter becomes a simple matter of adding the pipe and filter name: {%raw%}```<p>The date is {{ date | date }}.</p>```{%endraw%}
+Using the filter becomes a simple matter of adding the pipe and filter name: ```<p>The date is {{ date | date }}.</p>```
 
 I'm not happy with "date" being used twice there but I'd assume in a real app the Vue data value would probably have a nicer name. Next up is the number, which is a lot simpler:
 
@@ -129,10 +129,7 @@ Vue.filter('currency', s =>  {
 
 Note how the options are passed as a simple object in the second argument. You can read about other possible options at the [docs on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NumberFormat). The result? "Your current debt is €999,999,999.00."
 
-You can play with this version here:
-
-<p data-height="265" data-theme-id="dark" data-slug-hash="qxoyaN" data-default-tab="js,result" data-user="cfjedimaster" data-embed-version="2" data-pen-title="Vue Filter Post - P2" class="codepen">See the Pen <a href="https://codepen.io/cfjedimaster/pen/qxoyaN/">Vue Filter Post - P2</a> by Raymond Camden (<a href="https://codepen.io/cfjedimaster">@cfjedimaster</a>) on <a href="https://codepen.io">CodePen</a>.</p>
-<script async src="https://static.codepen.io/assets/embed/ei.js"></script>
+You can play with this version ![HERE](https://codepen.io/cfjedimaster/pen/qxoyaN/):
 
 As a quick note, keep in mind that the filters in the demo are running on every single input in the form fields. While it won't matter for the demo, in a real app that could cause performance issues and a computed property may make more sense. You could also cache the creation of the DateTimeFormatter and NumberFormatter so that you only need to use the format function on those global objects. Please feel free to fork my CodePens and share an example of that!
 
