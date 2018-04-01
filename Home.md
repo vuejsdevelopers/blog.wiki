@@ -41,6 +41,7 @@
 - [The Ultimate Vue.js & Laravel CRUD Tutorial](https://github.com/vuejsdevelopers/blog/wiki/The-Ultimate-Vue.js-&-Laravel-CRUD-Tutorial)
 - [Use Any Javascript Library With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Use-Any-Javascript-Library-With-Vue.js)
 - [Using JSX with Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Using-JSX-with-Vue.js)
+- [Vue CLI 3: A Game Changer For Frontend Development](https://github.com/vuejsdevelopers/blog/wiki/Vue-CLI-3:-A-Game-Changer-For-Frontend-Development)
 - [Vue.js Developers Yearly Wrap Up - Top 5 Articles Of 2017](https://github.com/vuejsdevelopers/blog/wiki/Vue.js-Developers-Yearly-Wrap-Up---Top-5-Articles-Of-2017)
 - [Vue.js is easier to learn than jQuery](https://github.com/vuejsdevelopers/blog/wiki/Vue.js-is-easier-to-learn-than-jQuery)
 - [Vue.js Server-Side Rendering With Vue Router: Step-By-Step Guide](https://github.com/vuejsdevelopers/blog/wiki/Vue.js-Server-Side-Rendering-With-Vue-Router:-Step-By-Step-Guide)
