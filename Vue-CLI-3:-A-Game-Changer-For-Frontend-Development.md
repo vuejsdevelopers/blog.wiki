@@ -48,6 +48,7 @@ If you have a favorite set of plugin preferences you want to use for every proje
 The elephant in the room of any tooling software is it's handling of Webpack.
 
 ![](https://media.giphy.com/media/Ki9ZNTNS7aC9q/giphy.gif)
+*When you inspect the Vue CLI 2 Webpack template config for the first time*
 
 You may be relieved when you install your first Vue CLI 3 project and see there is no *webpack.config.js* in the project root. This is because most project configuration for Vue CLI 3 is abstracted into plugins and is merged into the base configuration at runtime.
 
@@ -101,6 +102,7 @@ It's for these reasons that third-party Vue CLI 2 templates never really took of
 This is done to allow direct editing of the configuration. It's a pretty inflexible system, though, as it is irreversible and prevents you from being able to receive upgrades to the scripts, even if you only needed to edit just one.
 
 ![](https://media.giphy.com/media/3o7buhUyOZDo2T2oco/giphy.gif)
+*Ejecting from Create React App*
 
 And herein is the crowning achievement of Vue CLI 3: the flexibility of the plugins and configuration APIs means there is no need to eject a Vue CLI 3 project. As such, Vue CLI 3 projects will remain upgradable throughout their lifecycle.
 
@@ -120,6 +122,7 @@ vue serve
 And you'll instantly have a Vue project on the screen.
 
 ![](https://media.giphy.com/media/ZX63w9xm4ilgs/giphy.gif)
+*Using **vue serve** for the first time*
 
 ## Conclusion
 
