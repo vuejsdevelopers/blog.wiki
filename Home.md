@@ -30,6 +30,7 @@
 - [How To Publish Your Vue.js Component On NPM](https://github.com/vuejsdevelopers/blog/wiki/How-To-Publish-Your-Vue.js-Component-On-NPM)
 - [How To Not Screw Up UX In A Single Page Application](https://github.com/vuejsdevelopers/blog/wiki/How-To-Not-Screw-Up-UX-In-A-Single-Page-Application)
 - [How To (Safely) Use A jQuery Plugin With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/How-To-(Safely)-Use-A-jQuery-Plugin-With-Vue.js)
+- [Is My Single Page Application SEO Friendly?](https://github.com/vuejsdevelopers/blog/wiki/Is-My-Single-Page-Application-SEO-Friendly%3F)
 - [Migrating A VueJS App To Vuex](https://github.com/vuejsdevelopers/blog/wiki/Migrating-A-VueJS-App-To-Vuex)
 - [Offline First Masonry Grid Showcase with Vue](https://github.com/vuejsdevelopers/blog/wiki/Offline-First-Masonry-Grid-Showcase-with-Vue)
 - [Pre-Render A Vue.js App (With Node Or Laravel)](https://github.com/vuejsdevelopers/blog/wiki/Pre-Render-A-Vue.js-App-(With-Node-Or-Laravel))
