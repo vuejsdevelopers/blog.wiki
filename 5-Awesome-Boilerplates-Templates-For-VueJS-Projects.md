@@ -1,4 +1,4 @@
-![5 Awesome Boilerplates/Templates For VueJS Projects](tutorials/vue.js/vue-boilerplate-template-scaffold/boilerplate.jpg)
+![5 Awesome Boilerplates/Templates For VueJS Projects](https://d33wubrfki0l68.cloudfront.net/6d25af473eb1da4470e4fc97040e12fef0205d78/67953/images/posts/boilerplate.jpg)
 
 Are you about to begin an important Vue project? To ensure you start with a solid foundation, you might use a template (aka boilerplate, skeleton, starter, or scaffold) rather than starting from `npm init` or `vue init`.
 
@@ -30,7 +30,7 @@ If you need a solid Webpack setup then look no further than the [Webpack](https:
 
 This template leverages many cutting-edge features of Webpack and its ecosystem including hot reload, CSS extraction, linting and of course single-file component loading. It also includes separate configs optimized for development, production, and even testing.
 
-![vue-webpack-boilerplate screenshot](boilerplates_vue-webpack-boilerplate.png)
+![vue-webpack-boilerplate screenshot](https://d33wubrfki0l68.cloudfront.net/ba4460378067f4546007b4efb7c0d70bd415ae23/e60c2/images/posts/boilerplates_vue-webpack-boilerplate.png)
 
 Being part of Vue CLI 2, this is one of the least opinionated templates we'll feature and so  doesn't include many desirable extras like server-side rendering.
 
@@ -44,7 +44,7 @@ If you find the Webpack template a bit of overkill, you can try its little broth
 
 Do you need the superior UX of a progressive app? [Vue Starter](https://github.com/devCrossNet/vue-starter) is an SPA template for server-rendered PWAs. It includes Vuex and Vue Router configured to work with server-side rendering (SSR) out of the box.
 
-![vue-starter screenshot](boilerplates_vue-starter.png)
+![vue-starter screenshot](https://d33wubrfki0l68.cloudfront.net/65fabb5163c99d5530ef8d42abd953225705593d/9074c/images/posts/boilerplates_vue-starter.png)
 
 This project has put a lot of thought into ensuring your deployed project has amazing UX right from the beginning, like internationalization for multiple language support and a Lighthouse score of 90+ thanks to SSR and caching with service worker.
 
@@ -60,7 +60,7 @@ Additionally, document head tag management with [vue-meta](https://github.com/de
 
 If you need user authentication then check out [Vue Express Mongo Boilerplate](https://github.com/icebob/vue-express-mongo-boilerplate). This project provides a full-stack "MEVN" web app boilerplate with out-of-the-box authentication including user signup and social login with Google, Facebook, Twitter and GitHub.
 
-![vue-starter screenshot](boilerplates_vue-express-mongo.png)
+![vue-starter screenshot](https://d33wubrfki0l68.cloudfront.net/1a520541c4137936f44f5e4d3e50c2d820e18d9b/e0091/images/posts/boilerplates_vue-express-mongo.png)
 
 This template follows security best practices by using OAuth 2, Helmet (which adds secure HTTP headers) and Express Validator for input sanitization. It also provides support for several remote logging services.
 
@@ -78,7 +78,7 @@ Where many templates fall down is with their lack of documentation. Not so with 
 
 The great thing about the documentation for this template is that it explains not only what's included, but often what is not included, and why. For example, Chris explains why there's no TypeScript, Babel polyfills, Pug etc, which are common in other templates. 
 
-![vue-starter screenshot](boilerplates_vue-enterprise.png)
+![vue-starter screenshot](https://d33wubrfki0l68.cloudfront.net/1ef475c557d99cacbbbc50a2a0176997d2b39ca6/f64a4/images/posts/boilerplates_vue-enterprise.png)
 
 Don't let the plain-looking default page of this app fool you, it has plenty of features too. Some of my favorites include mock APIs for testing, and the inclusion of *generators* allowing you to setup components, views and layouts with unit tests automatically added. 
 
@@ -90,7 +90,7 @@ Vue Enterprise Boilerplate also supports Vue CLI 3 so the project could easily b
 
 GraphQL is all the rage right now, and many developers want it in their new Vue projects. Not many Vue templates have it though, so if you need GraphQL be sure to check out [Vuexpresso](https://github.com/Ethaan/vuexpresso).
 
-![vue-starter screenshot](boilerplates_vuexpresso.png)
+![vue-starter screenshot](https://d33wubrfki0l68.cloudfront.net/7946b832b94c363fe9fdfa1e5829f6ad47111b10/87891/images/posts/boilerplates_vuexpresso.png)
 
 This project uses GraphQL, Apollo and also GraphiQL UI, an in-browser IDE for exploring GraphQL. In addition to these, you get a well-configured Webpack setup, Vuex and Vue Router. You also get Storybook, which allows for interactive development, testing and sharing of UI components. 
 
