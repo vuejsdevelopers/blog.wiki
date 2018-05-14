@@ -7,6 +7,7 @@
 - [5 Awesome Boilerplates Templates For VueJS Projects](https://github.com/vuejsdevelopers/blog/wiki/5-Awesome-Boilerplates-Templates-For-VueJS-Projects)
 - [5 Great Talks From VueConf 2017, The First Vue.js Conference](https://github.com/vuejsdevelopers/blog/wiki/5-Great-Talks-From-VueConf-2017,-The-First-Vue.js-Conference)
 - [5 Vuex Plugins For Your Next VueJS Project](https://github.com/vuejsdevelopers/blog/wiki/5-Vuex-Plugins-For-Your-Next-VueJS-Project)
+- [7 Vue.js Backends Compared](https://github.com/vuejsdevelopers/blog/wiki/7-Vue.js-Backends-Compared)
 - [7 Ways To Define A Component Template in Vue.js](https://github.com/vuejsdevelopers/blog/wiki/7-Ways-To-Define-A-Component-Template-in-Vue.js)
 - [Advanced Server-Side Rendering With Laravel & Vue: Multi-Page App](https://github.com/vuejsdevelopers/blog/wiki/Advanced-Server-Side-Rendering-With-Laravel-&-Vue:-Multi-Page-App)
 - [Avoid This Common Anti-Pattern In Full-Stack Vue/Laravel Apps](https://github.com/vuejsdevelopers/blog/wiki/Avoid-This-Common-Anti-Pattern-In-Full-Stack-Vue-Laravel-Apps)
