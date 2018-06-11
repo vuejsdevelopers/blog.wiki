@@ -1,3 +1,5 @@
+![](https://d33wubrfki0l68.cloudfront.net/10c3a50384e9358a9eca0e2962e604cba25c2ecc/170f5/images/posts/prototyping.jpg)
+
 Have you ever worked on a project that got away from you? It's easy to start with a project, only to find yourself overwhelmed with new skills and challenges. Prototypes help keep projects small, and help developers decide if they're worth pursuing. Furthermore, we can leverage the flexibility of Vue to build prototypes, so we can iterate on ideas quickly.
 
 > *Note: this article was originally posted [here on the Vue.js Developers blog](https://vuejsdevelopers.com/2018/06/04/rapid-prototyping-vue/?jsdojo_id=gbw_rpv) on 2018/06/04*
