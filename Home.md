@@ -42,6 +42,7 @@
 - [Reactivity In Vue.js (And Its Pitfalls)](https://github.com/vuejsdevelopers/blog/wiki/Reactivity-In-Vue.js-(And-Its-Pitfalls))
 - [Server-Side Rendering With Laravel & Vue.js 2.5](https://github.com/vuejsdevelopers/blog/wiki/Server-Side-Rendering-With-Laravel-&-Vue.js-2.5)
 - [Single Page App Backends: Where Laravel Beats Node.js](https://github.com/vuejsdevelopers/blog/wiki/Single-Page-App-Backends:-Where-Laravel-Beats-Node.js)
+- [Speed Up Development With Prototyping and Vue](https://github.com/vuejsdevelopers/blog/wiki/Speed-Up-Development-With-Prototyping-and-Vue)
 - [Switching From React To Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Switching-From-React-To-Vue.js)
 - [The Ultimate Vue.js & Laravel CRUD Tutorial](https://github.com/vuejsdevelopers/blog/wiki/The-Ultimate-Vue.js-&-Laravel-CRUD-Tutorial)
 - [Use Any Javascript Library With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Use-Any-Javascript-Library-With-Vue.js)
