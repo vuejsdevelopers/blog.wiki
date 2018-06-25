@@ -31,6 +31,7 @@
 - [Getting Started with NativeScript Vue 1.0](https://github.com/vuejsdevelopers/blog/wiki/Getting-Started-with-NativeScript-Vue-1.0)
 - [Getting Started With TDD and Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Getting-Started-With-TDD-and-Vue.js)
 - [Getting Your Head Around Vue.js Scoped Slots](https://github.com/vuejsdevelopers/blog/wiki/Getting-Your-Head-Around-Vue.js-Scoped-Slots)
+- [How To Build Vue Components That Play Nice](https://github.com/vuejsdevelopers/blog/wiki/How-To-Build-Vue-Components-That-Play-Nice)
 - [How To Publish Your Vue.js Component On NPM](https://github.com/vuejsdevelopers/blog/wiki/How-To-Publish-Your-Vue.js-Component-On-NPM)
 - [How To Not Screw Up UX In A Single Page Application](https://github.com/vuejsdevelopers/blog/wiki/How-To-Not-Screw-Up-UX-In-A-Single-Page-Application)
 - [How To (Safely) Use A jQuery Plugin With Vue.js](https://github.com/vuejsdevelopers/blog/wiki/How-To-(Safely)-Use-A-jQuery-Plugin-With-Vue.js)
