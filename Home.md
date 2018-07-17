@@ -27,6 +27,7 @@
 - [Extending VueJS Components](https://github.com/vuejsdevelopers/blog/wiki/Extending-VueJS-Components)
 - [Faking Server-Side Rendering With Vue.js and Laravel](https://github.com/vuejsdevelopers/blog/wiki/Faking-Server-Side-Rendering-With-Vue.js-and-Laravel)
 - [Jargon Free Webpack Intro For VueJS Users](https://github.com/vuejsdevelopers/blog/wiki/Jargon-Free-Webpack-Intro-For-VueJS-Users)
+- [Make HTTP Requests to Remote Web Services in a NativeScript Vue App](https://github.com/vuejsdevelopers/blog/wiki/Make-HTTP-Requests-to-Remote-Web-Services-in-a-NativeScript-Vue-App)
 - [Managing User Permissions in a VueJS App](https://github.com/vuejsdevelopers/blog/wiki/Managing-User-Permissions-in-a-VueJS-App)
 - [Getting Started with NativeScript Vue 1.0](https://github.com/vuejsdevelopers/blog/wiki/Getting-Started-with-NativeScript-Vue-1.0)
 - [Getting Started With TDD and Vue.js](https://github.com/vuejsdevelopers/blog/wiki/Getting-Started-With-TDD-and-Vue.js)
