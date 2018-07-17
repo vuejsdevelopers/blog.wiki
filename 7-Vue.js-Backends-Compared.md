@@ -16,7 +16,7 @@ Your best bet is to get familiar with what's available so you can make a well-in
 - Django
 - Rails
 
-> *Note: this article was originally posted [here on the Vue.js Developers blog](	https://vuejsdevelopers.com/2018/05/07/vue-js-backends-express-laravel-firebase-wordpress-django-rails/?jsdojo_id=gbw_bbv) on 2018/05/07*
+> *Note: this article was originally posted [here on the Vue.js Developers blog](https://vuejsdevelopers.com/2018/05/07/vue-js-backends-express-laravel-firebase-wordpress-django-rails/?jsdojo_id=gbw_bbv) on 2018/05/07*
 
 ![Express logo](https://d33wubrfki0l68.cloudfront.net/652ecee4c45464da79fcf6c1613c34576f3b5646/fe8b7/images/posts/backends_express.png)
 
